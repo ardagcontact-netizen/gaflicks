@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Photography by Arda Gunes. Sports, events, portraits, and travel.">
+  <meta name="theme-color" content="#202020">
+  <title>Arda Gunes — Photography</title>
+  <style>
+    :root { color-scheme: dark; --background: #202020; --text: #ededeb; --muted: #b1b1ad; --line: #393939; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--background); color: var(--text); font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 1.5; }
+    a { color: inherit; text-decoration: none; text-underline-offset: 4px; }
+    a:hover { text-decoration: underline; }
+    a:focus-visible { outline: 2px solid var(--text); outline-offset: 5px; }
+    .skip-link { position: fixed; top: 12px; left: 12px; padding: 8px 12px; background: var(--text); color: var(--background); z-index: 10; transform: translateY(-200%); }
+    .skip-link:focus { transform: translateY(0); }
+    .sidebar { position: fixed; inset: 0 auto 0 0; width: 210px; padding: 42px 28px; }
+    .name { margin: 0 0 14px; font-size: 32px; font-weight: 500; }
+    .contact { display: flex; flex-direction: column; align-items: flex-start; gap: 7px; color: var(--muted); font-size: 13px; overflow-wrap: anywhere; }
+    .categories { display: flex; flex-direction: column; gap: 15px; margin-top: 56px; }
+    .categories a { width: fit-content; padding: 3px 0; }
+    main { margin-left: 210px; padding: 42px 32px 56px 10px; }
+    section { scroll-margin-top: 32px; margin-bottom: 64px; }
+    section:last-child { margin-bottom: 0; }
+    h2 { margin: 0 0 22px; font-size: 24px; font-weight: 400; text-align: center; }
+    .photos { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+    .photos > :nth-child(6) { grid-column: 2; }
+    /* Replace each placeholder with an img using the same class. */
+    .photo { display: grid; place-items: center; width: 100%; aspect-ratio: 4 / 5; background: #262626; border: 1px solid var(--line); color: var(--muted); font-size: 12px; }
+    img.photo { display: block; object-fit: cover; border: 0; }
+    @media (min-width: 1600px) { main { max-width: 1600px; margin-inline: auto; padding-left: 230px; } }
+    @media (max-width: 1050px) {
+      .sidebar { width: 180px; padding: 32px 22px; }
+      main { margin-left: 180px; padding: 32px 22px 40px 0; }
+      .photos { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .photos > :nth-child(6) { grid-column: auto; }
+    }
+    @media (max-width: 640px) {
+      .sidebar { position: relative; width: auto; padding: 24px 18px 0; }
+      .contact { gap: 5px; }
+      .categories { flex-direction: row; flex-wrap: wrap; gap: 12px 24px; margin-top: 28px; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+      main { margin: 0; padding: 28px 18px 36px; }
+      section { margin-bottom: 44px; scroll-margin-top: 20px; }
+      h2 { margin-bottom: 16px; }
+      .photos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to photos</a>
+  <header class="sidebar">
+    <h1 class="name">Arda Gunes</h1>
+    <div class="contact" aria-label="Contact and social links">
+      <a href="https://www.instagram.com/gaflicks.us/">@gaflicks.us</a>
+      <a href="https://www.linkedin.com/in/ardagunes09">LinkedIn</a>
+      <a href="mailto:arda.g.contact@gmail.com">Gmail</a>
+    </div>
+    <nav class="categories" aria-label="Photography categories">
+      <a href="#sports">Sports</a>
+      <a href="#events">Events</a>
+      <a href="#portraits">Portraits</a>
+      <a href="#travel">Travel</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section id="sports" aria-labelledby="sports-title">
+      <h2 id="sports-title">Sports</h2>
+      <div class="photos" role="group" aria-label="Sports photo placeholders">
+        <div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div>
+        <div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div>
+      </div>
+    </section>
+    <section id="events" aria-labelledby="events-title">
+      <h2 id="events-title">Events</h2>
+      <div class="photos" role="group" aria-label="Event photo placeholders">
+        <div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div>
+        <div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div>
+      </div>
+    </section>
+    <section id="portraits" aria-labelledby="portraits-title">
+      <h2 id="portraits-title">Portraits</h2>
+      <div class="photos" role="group" aria-label="Portrait photo placeholders">
+        <div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div>
+        <div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div>
+      </div>
+    </section>
+    <section id="travel" aria-labelledby="travel-title">
+      <h2 id="travel-title">Travel</h2>
+      <div class="photos" role="group" aria-label="Travel photo placeholders">
+        <div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div>
+        <div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
