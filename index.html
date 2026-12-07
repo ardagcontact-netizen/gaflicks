@@ -26,10 +26,11 @@
     section:last-child { margin-bottom: 0; }
     h2 { margin: 0 0 22px; font-size: 24px; font-weight: 400; text-align: center; }
     .photos { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
-    .photos > :nth-child(6) { grid-column: 2; }
-    /* Replace each placeholder with an img using the same class. */
+    .photos > :nth-child(6) { grid-column: auto; }
+    /* All photographs link to their full web-sized image. */
     .photo { display: grid; place-items: center; width: 100%; aspect-ratio: 4 / 5; background: #262626; border: 1px solid var(--line); color: var(--muted); font-size: 12px; }
-    img.photo { display: block; object-fit: cover; border: 0; }
+    img.photo { display: block; height: auto; object-fit: contain; border: 0; }
+    .photos > a { display: block; min-width: 0; }
     @media (min-width: 1600px) { main { max-width: 1600px; margin-inline: auto; padding-left: 230px; } }
     @media (max-width: 1050px) {
       .sidebar { width: 180px; padding: 32px 22px; }
@@ -68,30 +69,66 @@
   <main id="main">
     <section id="sports" aria-labelledby="sports-title">
       <h2 id="sports-title">Sports</h2>
-      <div class="photos" role="group" aria-label="Sports photo placeholders">
-        <div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div>
-        <div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div>
+      <div class="photos" role="group" aria-label="Sports photography">
+        <a href="images/sports/aurora-fc-mascot.jpg" aria-label="View photo: Aurora FC mascot holding the team flag on the field"><img class="photo" src="images/sports/aurora-fc-mascot.jpg" alt="Aurora FC mascot holding the team flag on the field" width="1080" height="1350" loading="lazy" decoding="async"></a>
+        <a href="images/sports/soccer-ball-control.jpg" aria-label="View photo: Soccer player controlling the ball on the field"><img class="photo" src="images/sports/soccer-ball-control.jpg" alt="Soccer player controlling the ball on the field" width="1080" height="1350" loading="lazy" decoding="async"></a>
+        <a href="images/sports/volleyball-teammates-at-net.jpg" aria-label="View photo: Volleyball teammates talking beside the net"><img class="photo" src="images/sports/volleyball-teammates-at-net.jpg" alt="Volleyball teammates talking beside the net" width="1600" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/sports/volleyball-player-between-points.jpg" aria-label="View photo: Volleyball player with teammates between points"><img class="photo" src="images/sports/volleyball-player-between-points.jpg" alt="Volleyball player with teammates between points" width="1600" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/sports/volleyball-team-celebration.jpg" aria-label="View photo: Volleyball team celebrating together on court"><img class="photo" src="images/sports/volleyball-team-celebration.jpg" alt="Volleyball team celebrating together on court" width="1600" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/sports/volleyball-block-at-net.jpg" aria-label="View photo: Volleyball player reaching above the net to block"><img class="photo" src="images/sports/volleyball-block-at-net.jpg" alt="Volleyball player reaching above the net to block" width="1600" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/sports/volleyball-team-huddle.jpg" aria-label="View photo: Volleyball teammates gathered in a close huddle"><img class="photo" src="images/sports/volleyball-team-huddle.jpg" alt="Volleyball teammates gathered in a close huddle" width="2000" height="1600" loading="lazy" decoding="async"></a>
+        <a href="images/sports/volleyball-overhead-set.jpg" aria-label="View photo: Volleyball player setting the ball overhead"><img class="photo" src="images/sports/volleyball-overhead-set.jpg" alt="Volleyball player setting the ball overhead" width="1600" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/sports/volleyball-jump-at-net.jpg" aria-label="View photo: Volleyball player jumping to reach the ball at the net"><img class="photo" src="images/sports/volleyball-jump-at-net.jpg" alt="Volleyball player jumping to reach the ball at the net" width="1600" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/sports/volleyball-national-championship.jpg" aria-label="View photo: Volleyball players beneath the national championship sign"><img class="photo" src="images/sports/volleyball-national-championship.jpg" alt="Volleyball players beneath the national championship sign" width="1600" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/sports/volleyball-huddle-blue-jerseys.jpg" aria-label="View photo: Volleyball team huddling in blue jerseys"><img class="photo" src="images/sports/volleyball-huddle-blue-jerseys.jpg" alt="Volleyball team huddling in blue jerseys" width="1600" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/sports/volleyball-player-on-court.jpg" aria-label="View photo: Volleyball player standing on court between plays"><img class="photo" src="images/sports/volleyball-player-on-court.jpg" alt="Volleyball player standing on court between plays" width="1600" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/sports/volleyball-court-reaction.jpg" aria-label="View photo: Volleyball player reacting on court"><img class="photo" src="images/sports/volleyball-court-reaction.jpg" alt="Volleyball player reacting on court" width="1564" height="1955" loading="lazy" decoding="async"></a>
+        <a href="images/sports/soccer-shot-on-goal.jpg" aria-label="View photo: Soccer player striking the ball on the field"><img class="photo" src="images/sports/soccer-shot-on-goal.jpg" alt="Soccer player striking the ball on the field" width="1080" height="1350" loading="lazy" decoding="async"></a>
+        <a href="images/sports/golf-swing-follow-through.jpg" aria-label="View photo: Golfer following through after a swing"><img class="photo" src="images/sports/golf-swing-follow-through.jpg" alt="Golfer following through after a swing" width="1333" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/sports/golf-practice-under-trees.jpg" aria-label="View photo: Golfer swinging during practice beneath trees"><img class="photo" src="images/sports/golf-practice-under-trees.jpg" alt="Golfer swinging during practice beneath trees" width="1333" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/sports/basketball-arena-warmup.jpg" aria-label="View photo: Basketball player warming up on an arena court"><img class="photo" src="images/sports/basketball-arena-warmup.jpg" alt="Basketball player warming up on an arena court" width="1125" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/sports/surfer-at-shore.jpg" aria-label="View photo: Surfer carrying a surfboard into the waves"><img class="photo" src="images/sports/surfer-at-shore.jpg" alt="Surfer carrying a surfboard into the waves" width="1333" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/sports/basketball-player-black-and-white.jpg" aria-label="View photo: Black and white portrait of a basketball player on court"><img class="photo" src="images/sports/basketball-player-black-and-white.jpg" alt="Black and white portrait of a basketball player on court" width="1333" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/sports/basketball-coach-team-talk.jpg" aria-label="View photo: Basketball coach speaking with the team during a timeout"><img class="photo" src="images/sports/basketball-coach-team-talk.jpg" alt="Basketball coach speaking with the team during a timeout" width="2000" height="1333" loading="lazy" decoding="async"></a>
+        <a href="images/sports/basketball-team-huddle.jpg" aria-label="View photo: Basketball team raising their hands together in a huddle"><img class="photo" src="images/sports/basketball-team-huddle.jpg" alt="Basketball team raising their hands together in a huddle" width="1600" height="2000" loading="lazy" decoding="async"></a>
       </div>
     </section>
     <section id="events" aria-labelledby="events-title">
       <h2 id="events-title">Events</h2>
-      <div class="photos" role="group" aria-label="Event photo placeholders">
-        <div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div>
-        <div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div>
+      <div class="photos" role="group" aria-label="Events photography">
+        <a href="images/events/concert-guitarist-in-red-light.jpg" aria-label="View photo: Guitarist singing into a microphone under red stage lighting"><img class="photo" src="images/events/concert-guitarist-in-red-light.jpg" alt="Guitarist singing into a microphone under red stage lighting" width="1600" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/events/panel-speakers-close-up.jpg" aria-label="View photo: Panel speakers smiling during an event"><img class="photo" src="images/events/panel-speakers-close-up.jpg" alt="Panel speakers smiling during an event" width="1600" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/events/panel-discussion-on-stage.jpg" aria-label="View photo: Speakers seated on stage during a panel discussion"><img class="photo" src="images/events/panel-discussion-on-stage.jpg" alt="Speakers seated on stage during a panel discussion" width="2000" height="1600" loading="lazy" decoding="async"></a>
+        <a href="images/events/greg-mendez-live-performance.jpg" aria-label="View photo: Greg Mendez performing with an acoustic guitar under red light"><img class="photo" src="images/events/greg-mendez-live-performance.jpg" alt="Greg Mendez performing with an acoustic guitar under red light" width="1080" height="1350" loading="lazy" decoding="async"></a>
+        <a href="images/events/scarlet-rae-acoustic-guitar.jpg" aria-label="View photo: Close view of Scarlet Rae playing acoustic guitar on stage"><img class="photo" src="images/events/scarlet-rae-acoustic-guitar.jpg" alt="Close view of Scarlet Rae playing acoustic guitar on stage" width="1080" height="1350" loading="lazy" decoding="async"></a>
+        <a href="images/events/scarlet-rae-live-performance.jpg" aria-label="View photo: Scarlet Rae singing and playing guitar on stage"><img class="photo" src="images/events/scarlet-rae-live-performance.jpg" alt="Scarlet Rae singing and playing guitar on stage" width="1080" height="1350" loading="lazy" decoding="async"></a>
       </div>
     </section>
     <section id="portraits" aria-labelledby="portraits-title">
       <h2 id="portraits-title">Portraits</h2>
-      <div class="photos" role="group" aria-label="Portrait photo placeholders">
-        <div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div>
-        <div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div>
+      <div class="photos" role="group" aria-label="Portraits photography">
+        <a href="images/portraits/autumn-portrait-by-tree.jpg" aria-label="View photo: Outdoor portrait beside a tree with autumn leaves"><img class="photo" src="images/portraits/autumn-portrait-by-tree.jpg" alt="Outdoor portrait beside a tree with autumn leaves" width="1600" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/portraits/autumn-portrait-seated.jpg" aria-label="View photo: Seated outdoor portrait with golden autumn foliage"><img class="photo" src="images/portraits/autumn-portrait-seated.jpg" alt="Seated outdoor portrait with golden autumn foliage" width="1600" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/portraits/studio-portrait-seated.jpg" aria-label="View photo: Black and white seated studio portrait"><img class="photo" src="images/portraits/studio-portrait-seated.jpg" alt="Black and white seated studio portrait" width="1600" height="2000" loading="lazy" decoding="async"></a>
       </div>
     </section>
     <section id="travel" aria-labelledby="travel-title">
       <h2 id="travel-title">Travel</h2>
-      <div class="photos" role="group" aria-label="Travel photo placeholders">
-        <div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div>
-        <div class="photo">Photo</div><div class="photo">Photo</div><div class="photo">Photo</div>
+      <div class="photos" role="group" aria-label="Travel photography">
+        <a href="images/travel/chicago-skyline-at-night.jpg" aria-label="View photo: Chicago skyline reflected across the water at night"><img class="photo" src="images/travel/chicago-skyline-at-night.jpg" alt="Chicago skyline reflected across the water at night" width="1600" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/travel/chicago-curved-tower.jpg" aria-label="View photo: Curved Chicago tower against a partly cloudy sky"><img class="photo" src="images/travel/chicago-curved-tower.jpg" alt="Curved Chicago tower against a partly cloudy sky" width="1600" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/travel/purple-lit-fountain.jpg" aria-label="View photo: Fountain spray illuminated in purple at night"><img class="photo" src="images/travel/purple-lit-fountain.jpg" alt="Fountain spray illuminated in purple at night" width="1500" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/travel/orange-cat-outdoors.jpg" aria-label="View photo: Orange and white cat sitting against a leafy background"><img class="photo" src="images/travel/orange-cat-outdoors.jpg" alt="Orange and white cat sitting against a leafy background" width="1600" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/travel/market-produce-vendor.jpg" aria-label="View photo: Vendor arranging produce at an outdoor market"><img class="photo" src="images/travel/market-produce-vendor.jpg" alt="Vendor arranging produce at an outdoor market" width="1600" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/travel/dragonfly-on-reed.jpg" aria-label="View photo: Dragonfly resting on the tip of a reed"><img class="photo" src="images/travel/dragonfly-on-reed.jpg" alt="Dragonfly resting on the tip of a reed" width="1619" height="1295" loading="lazy" decoding="async"></a>
+        <a href="images/travel/market-fish-vendor.jpg" aria-label="View photo: Fish vendor working at a market counter"><img class="photo" src="images/travel/market-fish-vendor.jpg" alt="Fish vendor working at a market counter" width="1600" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/travel/ephesus-carved-ceiling.jpg" aria-label="View photo: Detailed carved stone ceiling at Ephesus"><img class="photo" src="images/travel/ephesus-carved-ceiling.jpg" alt="Detailed carved stone ceiling at Ephesus" width="2000" height="1600" loading="lazy" decoding="async"></a>
+        <a href="images/travel/ephesus-ruins-at-sunset.jpg" aria-label="View photo: Sunset shining over ancient ruins at Ephesus"><img class="photo" src="images/travel/ephesus-ruins-at-sunset.jpg" alt="Sunset shining over ancient ruins at Ephesus" width="1600" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/travel/ephesus-sunlit-stone-doorway.jpg" aria-label="View photo: Sunlight passing through a stone doorway at Ephesus"><img class="photo" src="images/travel/ephesus-sunlit-stone-doorway.jpg" alt="Sunlight passing through a stone doorway at Ephesus" width="1600" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/travel/ephesus-stone-columns.jpg" aria-label="View photo: Carved stone columns at Ephesus against the sky"><img class="photo" src="images/travel/ephesus-stone-columns.jpg" alt="Carved stone columns at Ephesus against the sky" width="1600" height="2000" loading="lazy" decoding="async"></a>
+        <a href="images/travel/empire-state-building.jpg" aria-label="View photo: Empire State Building rising above a neighboring building"><img class="photo" src="images/travel/empire-state-building.jpg" alt="Empire State Building rising above a neighboring building" width="1080" height="1620" loading="lazy" decoding="async"></a>
+        <a href="images/travel/palm-tree-sunlight.jpg" aria-label="View photo: Sunlight filtering through palm tree fronds"><img class="photo" src="images/travel/palm-tree-sunlight.jpg" alt="Sunlight filtering through palm tree fronds" width="2000" height="1600" loading="lazy" decoding="async"></a>
+        <a href="images/travel/bird-on-branch.jpg" aria-label="View photo: Small bird perched on a branch against a blue sky"><img class="photo" src="images/travel/bird-on-branch.jpg" alt="Small bird perched on a branch against a blue sky" width="2000" height="1333" loading="lazy" decoding="async"></a>
       </div>
     </section>
   </main>

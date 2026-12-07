@@ -1,0 +1,354 @@
+[
+  {
+    "original": "Batch-1-31.jpg",
+    "path": "images/sports/aurora-fc-mascot.jpg",
+    "category": "sports",
+    "alt": "Aurora FC mascot holding the team flag on the field",
+    "width": 1080,
+    "height": 1350
+  },
+  {
+    "original": "Batch-2-4.jpg",
+    "path": "images/sports/soccer-ball-control.jpg",
+    "category": "sports",
+    "alt": "Soccer player controlling the ball on the field",
+    "width": 1080,
+    "height": 1350
+  },
+  {
+    "original": "Chicago Day 1-16.JPG",
+    "path": "images/events/concert-guitarist-in-red-light.jpg",
+    "category": "events",
+    "alt": "Guitarist singing into a microphone under red stage lighting",
+    "width": 1600,
+    "height": 2000
+  },
+  {
+    "original": "Chicago Day 1-23.JPG",
+    "path": "images/travel/chicago-skyline-at-night.jpg",
+    "category": "travel",
+    "alt": "Chicago skyline reflected across the water at night",
+    "width": 1600,
+    "height": 2000
+  },
+  {
+    "original": "Chicago-2-17.JPG",
+    "path": "images/travel/chicago-curved-tower.jpg",
+    "category": "travel",
+    "alt": "Curved Chicago tower against a partly cloudy sky",
+    "width": 1600,
+    "height": 2000
+  },
+  {
+    "original": "DSCN0610.jpg",
+    "path": "images/travel/purple-lit-fountain.jpg",
+    "category": "travel",
+    "alt": "Fountain spray illuminated in purple at night",
+    "width": 1500,
+    "height": 2000
+  },
+  {
+    "original": "David-15.JPEG",
+    "path": "images/portraits/autumn-portrait-by-tree.jpg",
+    "category": "portraits",
+    "alt": "Outdoor portrait beside a tree with autumn leaves",
+    "width": 1600,
+    "height": 2000
+  },
+  {
+    "original": "Day 1-Volleyball-15.JPG",
+    "path": "images/sports/volleyball-teammates-at-net.jpg",
+    "category": "sports",
+    "alt": "Volleyball teammates talking beside the net",
+    "width": 1600,
+    "height": 2000
+  },
+  {
+    "original": "Day 1-Volleyball-16.JPG",
+    "path": "images/sports/volleyball-player-between-points.jpg",
+    "category": "sports",
+    "alt": "Volleyball player with teammates between points",
+    "width": 1600,
+    "height": 2000
+  },
+  {
+    "original": "Day 1-Volleyball-31.JPG",
+    "path": "images/sports/volleyball-team-celebration.jpg",
+    "category": "sports",
+    "alt": "Volleyball team celebrating together on court",
+    "width": 1600,
+    "height": 2000
+  },
+  {
+    "original": "Day 1-Volleyball-35.JPG",
+    "path": "images/sports/volleyball-block-at-net.jpg",
+    "category": "sports",
+    "alt": "Volleyball player reaching above the net to block",
+    "width": 1600,
+    "height": 2000
+  },
+  {
+    "original": "Day 2-Volleyball-17.JPG",
+    "path": "images/sports/volleyball-team-huddle.jpg",
+    "category": "sports",
+    "alt": "Volleyball teammates gathered in a close huddle",
+    "width": 2000,
+    "height": 1600
+  },
+  {
+    "original": "Day 2-Volleyball-20.JPG",
+    "path": "images/sports/volleyball-overhead-set.jpg",
+    "category": "sports",
+    "alt": "Volleyball player setting the ball overhead",
+    "width": 1600,
+    "height": 2000
+  },
+  {
+    "original": "Day 3-Volleyball-11.JPG",
+    "path": "images/sports/volleyball-jump-at-net.jpg",
+    "category": "sports",
+    "alt": "Volleyball player jumping to reach the ball at the net",
+    "width": 1600,
+    "height": 2000
+  },
+  {
+    "original": "Day 3-Volleyball-25.JPG",
+    "path": "images/sports/volleyball-national-championship.jpg",
+    "category": "sports",
+    "alt": "Volleyball players beneath the national championship sign",
+    "width": 1600,
+    "height": 2000
+  },
+  {
+    "original": "Day 3-Volleyball-3.JPG",
+    "path": "images/sports/volleyball-huddle-blue-jerseys.jpg",
+    "category": "sports",
+    "alt": "Volleyball team huddling in blue jerseys",
+    "width": 1600,
+    "height": 2000
+  },
+  {
+    "original": "Day 4-Volleyball-19.JPG",
+    "path": "images/sports/volleyball-player-on-court.jpg",
+    "category": "sports",
+    "alt": "Volleyball player standing on court between plays",
+    "width": 1600,
+    "height": 2000
+  },
+  {
+    "original": "Day 4-Volleyball-3.JPG",
+    "path": "images/sports/volleyball-court-reaction.jpg",
+    "category": "sports",
+    "alt": "Volleyball player reacting on court",
+    "width": 1564,
+    "height": 1955
+  },
+  {
+    "original": "Day 5-Speakers-19.JPG",
+    "path": "images/events/panel-speakers-close-up.jpg",
+    "category": "events",
+    "alt": "Panel speakers smiling during an event",
+    "width": 1600,
+    "height": 2000
+  },
+  {
+    "original": "Day 5-Speakers-9.JPG",
+    "path": "images/events/panel-discussion-on-stage.jpg",
+    "category": "events",
+    "alt": "Speakers seated on stage during a panel discussion",
+    "width": 2000,
+    "height": 1600
+  },
+  {
+    "original": "Day-3.JPG",
+    "path": "images/travel/orange-cat-outdoors.jpg",
+    "category": "travel",
+    "alt": "Orange and white cat sitting against a leafy background",
+    "width": 1600,
+    "height": 2000
+  },
+  {
+    "original": "Day-4-10.jpg",
+    "path": "images/travel/market-produce-vendor.jpg",
+    "category": "travel",
+    "alt": "Vendor arranging produce at an outdoor market",
+    "width": 1600,
+    "height": 2000
+  },
+  {
+    "original": "Day-7-2.JPG",
+    "path": "images/travel/dragonfly-on-reed.jpg",
+    "category": "travel",
+    "alt": "Dragonfly resting on the tip of a reed",
+    "width": 1619,
+    "height": 1295
+  },
+  {
+    "original": "Day-7-8.JPG",
+    "path": "images/travel/market-fish-vendor.jpg",
+    "category": "travel",
+    "alt": "Fish vendor working at a market counter",
+    "width": 1600,
+    "height": 2000
+  },
+  {
+    "original": "Day-8-Efes-14.JPG",
+    "path": "images/travel/ephesus-carved-ceiling.jpg",
+    "category": "travel",
+    "alt": "Detailed carved stone ceiling at Ephesus",
+    "width": 2000,
+    "height": 1600
+  },
+  {
+    "original": "Day-8-Efes-32.JPG",
+    "path": "images/travel/ephesus-ruins-at-sunset.jpg",
+    "category": "travel",
+    "alt": "Sunset shining over ancient ruins at Ephesus",
+    "width": 1600,
+    "height": 2000
+  },
+  {
+    "original": "Day-8-Efes-47.JPG",
+    "path": "images/travel/ephesus-sunlit-stone-doorway.jpg",
+    "category": "travel",
+    "alt": "Sunlight passing through a stone doorway at Ephesus",
+    "width": 1600,
+    "height": 2000
+  },
+  {
+    "original": "Day-8-Efes-64.JPG",
+    "path": "images/travel/ephesus-stone-columns.jpg",
+    "category": "travel",
+    "alt": "Carved stone columns at Ephesus against the sky",
+    "width": 1600,
+    "height": 2000
+  },
+  {
+    "original": "Goal 2-5.JPG",
+    "path": "images/sports/soccer-shot-on-goal.jpg",
+    "category": "sports",
+    "alt": "Soccer player striking the ball on the field",
+    "width": 1080,
+    "height": 1350
+  },
+  {
+    "original": "Golf Practice Photos-16.JPG",
+    "path": "images/sports/golf-swing-follow-through.jpg",
+    "category": "sports",
+    "alt": "Golfer following through after a swing",
+    "width": 1333,
+    "height": 2000
+  },
+  {
+    "original": "Golf Practice Photos-4.JPG",
+    "path": "images/sports/golf-practice-under-trees.jpg",
+    "category": "sports",
+    "alt": "Golfer swinging during practice beneath trees",
+    "width": 1333,
+    "height": 2000
+  },
+  {
+    "original": "Greg Mendez-34.JPG",
+    "path": "images/events/greg-mendez-live-performance.jpg",
+    "category": "events",
+    "alt": "Greg Mendez performing with an acoustic guitar under red light",
+    "width": 1080,
+    "height": 1350
+  },
+  {
+    "original": "IMG_0885.JPG",
+    "path": "images/travel/empire-state-building.jpg",
+    "category": "travel",
+    "alt": "Empire State Building rising above a neighboring building",
+    "width": 1080,
+    "height": 1620
+  },
+  {
+    "original": "IMG_1543.heic",
+    "path": "images/sports/basketball-arena-warmup.jpg",
+    "category": "sports",
+    "alt": "Basketball player warming up on an arena court",
+    "width": 1125,
+    "height": 2000
+  },
+  {
+    "original": "IMG_2407.jpg",
+    "path": "images/travel/palm-tree-sunlight.jpg",
+    "category": "travel",
+    "alt": "Sunlight filtering through palm tree fronds",
+    "width": 2000,
+    "height": 1600
+  },
+  {
+    "original": "IMG_3916.JPG",
+    "path": "images/travel/bird-on-branch.jpg",
+    "category": "travel",
+    "alt": "Small bird perched on a branch against a blue sky",
+    "width": 2000,
+    "height": 1333
+  },
+  {
+    "original": "IMG_3925.JPG",
+    "path": "images/sports/surfer-at-shore.jpg",
+    "category": "sports",
+    "alt": "Surfer carrying a surfboard into the waves",
+    "width": 1333,
+    "height": 2000
+  },
+  {
+    "original": "IMG_9407.JPG",
+    "path": "images/sports/basketball-player-black-and-white.jpg",
+    "category": "sports",
+    "alt": "Black and white portrait of a basketball player on court",
+    "width": 1333,
+    "height": 2000
+  },
+  {
+    "original": "IMG_9601.JPG",
+    "path": "images/sports/basketball-coach-team-talk.jpg",
+    "category": "sports",
+    "alt": "Basketball coach speaking with the team during a timeout",
+    "width": 2000,
+    "height": 1333
+  },
+  {
+    "original": "JV Ponies vs Royals-29.jpg",
+    "path": "images/sports/basketball-team-huddle.jpg",
+    "category": "sports",
+    "alt": "Basketball team raising their hands together in a huddle",
+    "width": 1600,
+    "height": 2000
+  },
+  {
+    "original": "Nico-batch-1--16.JPEG",
+    "path": "images/portraits/autumn-portrait-seated.jpg",
+    "category": "portraits",
+    "alt": "Seated outdoor portrait with golden autumn foliage",
+    "width": 1600,
+    "height": 2000
+  },
+  {
+    "original": "Scarlet Rae-11.JPG",
+    "path": "images/events/scarlet-rae-acoustic-guitar.jpg",
+    "category": "events",
+    "alt": "Close view of Scarlet Rae playing acoustic guitar on stage",
+    "width": 1080,
+    "height": 1350
+  },
+  {
+    "original": "Scarlet Rae-15.JPG",
+    "path": "images/events/scarlet-rae-live-performance.jpg",
+    "category": "events",
+    "alt": "Scarlet Rae singing and playing guitar on stage",
+    "width": 1080,
+    "height": 1350
+  },
+  {
+    "original": "Shwarnim-Chair-Casual-10.JPG",
+    "path": "images/portraits/studio-portrait-seated.jpg",
+    "category": "portraits",
+    "alt": "Black and white seated studio portrait",
+    "width": 1600,
+    "height": 2000
+  }
+]
